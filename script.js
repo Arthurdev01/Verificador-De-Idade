@@ -4,8 +4,8 @@ function verificar(){
     let fAno = document.getElementById('txtano') // aqui eh o ano que a pessoa colocou no formulario usou o id do html da caixa de ano
     let res = document.getElementById('res') // aqui pegando o resultado e mostrando no html pelo id que criamos na div res
     if(fAno.value.length == 0 || Number(fAno.value) > ano){ // aqui estoum fazendo uma verificaçao no que  a pessoa coloca de ano no meu input
-        window.alert('erro verifique os dados e tente novamente')
-    } else{
+        window.alert('Erro verifique os dados e tente novamente')
+    } else{ 
         let fsex = document.getElementsByName('radsex') // aqui estou pegando o sexo que a pessoa selecionou 
         let idade = ano - Number(fAno.value) // aqui estou fazendo a conta do ano digitado menos o ano que estamos 
         let genero = ''
@@ -23,7 +23,7 @@ function verificar(){
                 // idoso
             }
         }else if (fsex[1].checked) {
-            genero = 'mulher'
+            genero = 'Mulher'
             if (idade >= 0 && idade < 10){
                 //criança
             }else if(idade < 21 ){
@@ -35,7 +35,7 @@ function verificar(){
             }
         }
         res.style.textAlign = 'center' // centralizando a linha 
-        res.innerHTML = `detectamos ${genero} com ${idade} anos.` //  aqui estamos exibindo mensagem na tela 
+        res.innerHTML = `Detectamos ${genero} com ${idade} Anos.` //  aqui estamos exibindo mensagem na tela 
         res.appendChild(img)// coloca para aparecer embaixo, depois do detectamos e etc 
     }
 }
